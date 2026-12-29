@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard - Champions CC</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🏏 Champions <span>CC</span></div>
+            <button class="menu-toggle">☰</button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="registration.html">Register</a></li>
+                <li><a href="teams.html">Teams</a></li>
+                <li><a href="fixtures.html">Fixtures</a></li>
+                <li><a href="live-scores.html">Live Scores</a></li>
+                <li><a href="stats.html">Stats</a></li>
+                <li><a href="fees.html">Fees</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="admin.html" class="active">Admin</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section>
+        <div id="loginBox" class="form-container">
+            <h2 style="color:var(--primary);text-align:center;margin-bottom:20px">🔐 Admin Login</h2>
+            <form onsubmit="adminLogin(event)">
+                <div class="form-group">
+                    <label>Username</label>
+                    <input type="text" id="adminUser" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="adminPass" required>
+                </div>
+                <button type="submit" class="btn" style="width:100%">Login</button>
+                <p style="text-align:center;margin-top:15px;color:#666;font-size:0.9rem">
+                    Demo: <strong>admin</strong> / <strong>admin123</strong>
+                </p>
+            </form>
+        </div>
+
+        <div id="adminPanel" style="display:none">
+            <h2 class="section-title">📊 Admin Dashboard</h2>
+            <p class="section-subtitle">Welcome, Administrator!</p>
+
+            <div class="grid" style="margin-bottom:30px">
+                <div class="stat-card" style="border-top:4px solid #10b981">
+                    <div class="stat-number" id="statPlayers">0</div>
+                    <div class="stat-label">Total Players</div>
+                </div>
+                <div class="stat-card" style="border-top:4px solid #3b82f6">
+                    <div class="stat-number" id="statFees">0</div>
+                    <div class="stat-label">Fee Records</div>
+                </div>
+                <div class="stat-card" style="border-top:4px solid #10b981">
+                    <div class="stat-number" id="statPaid">₹0</div>
+                    <div class="stat-label">Total Paid</div>
+                </div>
+                <div class="stat-card" style="border-top:4px solid #ef4444">
+                    <div class="stat-number" id="statPending">₹0</div>
+                    <div class="stat-label">Pending Amount</div>
+                </div>
+            </div>
+
+            <div class="grid">
+                <div class="card">
+                    <h3>⚡ Quick Actions</h3>
+                    <a href="registration.html" class="btn" style="margin:5px">Add Player</a>
+                    <a href="fees.html" class="btn" style="margin:5px">Manage Fees</a>
+                    <a href="fixtures.html" class="btn" style="margin:5px">View Fixtures</a>
+                </div>
+                <div class="card">
+                    <h3>📢 Club Info</h3>
+                    <p><strong>Founded:</strong> 2010</p>
+                    <p><strong>Active Teams:</strong> 6</p>
+                    <p><strong>Grounds:</strong> 3</p>
+                    <p><strong>Tournaments:</strong> 100+ won</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-bottom">© 2026 Champions Cricket Club</div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
